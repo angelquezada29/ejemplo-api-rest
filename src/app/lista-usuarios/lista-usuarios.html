@@ -1,0 +1,21 @@
+<div class="container">
+    <!-- Content here -->
+    <h1 class="display-6">Lista de usuarios</h1>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let usuario of listaUsuarios">
+                <td>{{ usuario.id }}</td>
+                <td>{{ usuario.nombre }}</td>
+                <td>{{ usuario.email }}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
