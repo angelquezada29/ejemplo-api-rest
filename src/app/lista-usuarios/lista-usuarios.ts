@@ -5,8 +5,7 @@ import { HttpClient, HttpClientModule } from '@angular/common/http';
 
 @Component({
   selector: 'app-lista-usuarios',
-  standalone: true,
-  imports: [CommonModule, HttpClientModule],
+  imports: [CommonModule] ,
   templateUrl: './lista-usuarios.html',
   styleUrl: './lista-usuarios.scss',
 })
